@@ -34,6 +34,6 @@ Phrasebound builds on ideas from IdiomsTube (Lin, 2022, *ReCALL* 34(2), 185–20
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Data in `ext/data/`: the licences of their sources, mostly CC BY-SA 4.0 (see `ext/data/LICENCES.md` and `ext/credits.html`).
+Code: MIT (see `LICENSE`; data notes in `DATA_LICENCES.md`). Data in `ext/data/`: the licences of their sources, mostly CC BY-SA 4.0 (see `ext/data/LICENCES.md` and `ext/credits.html`).
 
 Author: Peter Pang, Independent Researcher, Hong Kong, ORCID [0009-0006-5503-0604](https://orcid.org/0009-0006-5503-0604)
